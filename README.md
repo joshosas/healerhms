@@ -274,9 +274,9 @@ This project is licensed under the MIT License.
 
 ## Author
 
-Smart Aghadueki
+Joshua Aigbiremhon
 
-GitHub: [github.com/smartadukis](https://github.com/smartadukis/hms)
+GitHub: [github.com/joshosas](https://github.com/joshosas/healerhms)
 
 ```
 
